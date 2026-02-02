@@ -1,0 +1,440 @@
+/* Practice 1 */
+/* #box{
+    background-color: blue;
+    color: aliceblue;
+}
+ .heading{
+    color: red;
+} 
+h1,h2,h3{
+    color: blueviolet;
+}
+button{
+    background-color: green;
+} */
+/* Practice 2 */
+/* *{
+    font-family: "times new reman";
+ }
+
+h1{
+    text-align: center;
+    text-transform: capitalize;
+}
+#outer{
+    font-size: 25px;
+}
+#inner{
+    font-size: 20px;
+} */
+/* Practice 3 */
+/* *{
+   padding: 0%;
+   margin: 0%;
+   color: white;
+ }
+ .myclass{
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    border-radius: 50%;
+ }
+ #navbar{
+    height: 60px;
+        background-color: black;
+   
+ }
+ button{
+    background-color: #f08804;
+ }
+    input{
+    background-color: #f08804;
+}
+ #logo{
+    color: #f08804;
+    font-size: 25px;
+ }
+ a{
+    margin-right: 200px;
+    text-decoration: none;
+ } */
+/* Practice 4 */
+/* #navbar{
+    height: 60px;
+    background-color: black;
+   
+ }
+ button{
+    background-color: #f08804;
+ }
+ input{
+   margin-left: 20px;
+ }
+ #logo{
+    color: #f08804;
+    font-size: 25px;
+ }
+ a{
+    margin-right: 200px;
+    text-decoration: none;
+ }
+  .ContectBox{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    display: inline-block;
+
+  }
+  #Contect{
+   height: 500px;
+  }
+  footer{
+   background-color: black;
+   text-align: center;
+  } */
+/* Practice 5 */
+/* div{
+   height: 100px;
+   width: 100px;
+   background-image: url("image.png");
+   background-size: cover;
+   color: aliceblue;
+   position: fixed;
+   right: 0px;
+   top: 50px;
+} */
+/* Practice 6 */
+/* .navbar{
+   background-color: aqua;
+   display: flex;
+   justify-content: space-evenly;
+ }
+ a{
+   text-decoration: none;
+   color: black;
+ }
+ li{
+   list-style-type:none;
+   display: inline;
+   background-color: #adacac;
+
+ }
+ .outer{
+   height: 300px;
+   width: 300px;
+   background-color: brown;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+ }
+ .inner{
+   height: 150px;
+   width: 150px;
+   background-color: aquamarine;
+ } */
+/* Practice 7 */
+/* div {
+   height: 200px;
+   width: 200px;
+   background-color: blueviolet;
+}
+
+@media (max-width:300px){
+   div{
+      background-color: green;
+   }
+  } 
+@media (min-width:300px) and (max-width:400px) {
+   div {
+      background-color: pink;
+   }
+}
+
+@media (min-width:400px) and (max-width:600px) {
+   div {
+      background-color: red;
+   }
+}
+
+@media (min-width:600px) {
+   div {
+      background-color: blue;
+   }
+} */
+ /* Prectice 8 */
+ .loader{
+   height: 200px;
+   width: 200px;
+   border-radius: 50%;
+   /* border: 20px solid palegreen; */
+   border-top: 5px solid black;
+   animation: loaderAnimation 2s ease-in-out 1s infinite normal;
+ }
+ @keyframes loaderAnimation{
+   from {
+      transform: rotate(0deg);
+   }
+   to {
+      transform: rotate(360deg);
+   }
+ }
+ 
+ 
+
+/* ***************************** */
+
+ /* h5{
+    background-color: pink;
+    color: aqua;
+}
+body{
+    background-color: #b7c5d8;
+    } */
+/* *{
+        color: black;
+    }
+    #heading1{
+        color: blueviolet;
+    }
+    .myclass{
+        color: brown;
+    }
+     p{
+    text-align: left;
+    font-weight: 200;
+    font-family: 'Courier New', Courier, monospace;
+ }
+ h1{
+    text-align: center;
+    text-decoration: underline;
+    text-decoration: red underline;
+    font-weight: 900;
+ }
+ a{
+    text-decoration: none;
+ }
+ #myid{
+    color: blue;
+    font-size: 20px;
+ }
+ #one{
+    line-height: 20px;
+ } */
+/* div{
+    height: 100px;
+    background-color: blueviolet;
+    width: 100px;
+    border-width: 2px;
+    border-color: black;
+    border-style: solid;
+  }
+  h1{
+    height: 50px;
+    width: 200px;
+    text-align: center;
+    background-color: aqua;
+    border: 2px dotted palevioletred;
+  } */
+
+/* div{
+    background-color: aqua;
+    width: 200px;
+    height: 200px;
+    margin: 25px;
+    padding: 25px;
+    display: block;
+    display: inline;
+    display: inline-block;
+   }
+    #box1{
+        display: none;
+        visibility: hidden;
+    } */
+/* div{
+      background-color: wheat;
+        width: 100px;
+        height: 100px;
+        margin: 25px;
+        padding: 25px;
+       display: inline-block;
+        font-size: 20px;
+        color: rgba(255,0,0,0.5);
+     }
+     h2{
+        color: rgb(255,0,0,1);
+     }
+     #box1{
+      background-color: rgba(0,0,255,0.75);
+     }
+     #box2{
+      background-color: rgba(0,0,255,0.5);
+
+     }
+     #box3{
+      background-color: rgba(0,0,255,0.25);
+     } */
+/* leval 5 */
+/* #box1{
+         height: 100px;
+         width: 100px;
+         width: 200px;
+         background-color: blue;
+         font-size: 20px;
+      }
+      #box2{
+         height: 50px;
+         width: 50%;
+         background-color: yellow;
+         margin: 10%;
+         font-size: 2em;
+         2 times of perent font size
+         width: 5rem;
+      } */
+/* #box1 {
+   position: static;
+}
+
+#box2 {
+   position: relative;
+   top: 20px;
+   left: 10px;
+   z-index: 1;
+}
+
+#box3 {
+   position: absolute;
+   top: 500px;
+   left: 20px;
+}
+#box4{
+   position: fixed;
+   top: 50px;
+  z-index: 0;
+} */
+/* #box5{
+   position: sticky;
+  
+} */
+ /* div {
+   height: 100px;
+   width: 100px;
+   background-color: aqua;
+   border: 2px solid black;
+   display: inline-block;
+}
+#box1{
+   background-image: url("image.png");
+   background-size: cover;
+}
+#box2{
+   background-image: url("image.png");
+   background-size: contain;
+   background-repeat: no-repeat;
+}
+#box3{
+   background-image: url("image.png");
+   background-size: auto;
+
+} */
+ /* level 4 */
+ body{
+   text-align: center;
+ }
+ div{
+   height: 100px;
+   width: 100px;
+   display: inline-block;
+   border: 2px solid black;
+ }
+ #container{
+   width: 800px;
+   height: 200px;
+   display: flex;
+   /* flex-direction: column; */
+   flex-direction: row;
+   justify-items: center;
+   justify-content: center;
+   flex-wrap: wrap;
+   align-items: stretch;
+ }
+ #box4{
+   align-self: self-end;
+ }
+
+ 
+
+
+/* **************************************************8 */
+
+ div {
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    position: absolute;
+    top: 200px;
+    left: 300px;
+    animation: priya 3s ease-in-out 1s infinite alternate;
+    /* animation-name: priya; */
+    /* animation-duration: 2s; */
+    /* animation-timing-function: ease-in; */
+    /* animation-delay: 0s; */
+    /* animation-iteration-count: infinite; */
+    /* animation-direction: normal; */
+    /* animation-direction: alternate; */
+    /* animation-direction: reverse; */
+    /* animation-direction: alternate-reverse; */
+
+
+}
+
+@keyframes priya {
+    0% {
+        left: 0px;
+        background-color: palevioletred;
+    }
+    50%{
+        left: 200px;
+        background-color: blue;
+        color: paleturquoise;
+
+    }
+
+    100% {
+        left: 400px;
+        background-color: yellowgreen;
+        color: aliceblue;
+    }
+}
+
+/* ye div mei aplly huaa hei okay */
+/* transition-property: all;
+    transition-duration:2s;
+    transition-timing-function: initial;
+    transition-delay: 1s; */
+/* transition: all 2s ease-in-out ; */
+/* transform: rotate(45deg); */
+/* transform: scale(2,3); */
+/* transform:translate(-20px) ; */
+/* transform: translateY(50px); */
+
+
+/* div:hover{
+    background-color: brown;
+    color: blanchedalmond;
+    font-size: 20px;
+} */
+/* transform: rotate(90deg); */
+/* transform: scale(2); */
+/* transform: scalex(4); */
+/* transform: scale3d(2); */
+/* transform: translate(-20px); */
+/* transform: translate(100px ,60px); */
+/* transform: skew(30deg); */
+
+/*
+div:active{
+    background-color: palevioletred;
+    } */
+/* transform: scaleX(2); */
+/* transform: scale3d(3); */
